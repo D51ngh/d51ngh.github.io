@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Damanpreet Singh — Research</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1218);--ink:light-dark(#14161c,#e9ebf0);--mute:light-dark(#5a606c,#a3a9b5);
+--line:light-dark(#e3e5ea,#262b35);--panel:light-dark(#f6f7f9,#161a22);
+--x:light-dark(#2d5bd7,#7aa0ff);--xf:light-dark(#e6edfd,#1b2645);--z:light-dark(#d9473b,#ff8a7d);--zf:light-dark(#fde9e6,#3a1f1d);
+--q:light-dark(#14161c,#e9ebf0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--x);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--x);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:18px}
+h3{font-size:21px;margin:26px 0 8px}
+p{margin:0 0 14px;max-width:68ch}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:0 max(4vw,16px);min-height:60px}
+.brand{font-family:"Source Serif 4",serif;font-weight:700;font-size:19px;color:var(--ink);text-decoration:none;flex:none}
+.top nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto}
+.top nav a{flex:none;color:var(--mute);text-decoration:none;font-size:15px;padding:10px 12px;border-radius:6px;min-height:44px;display:flex;align-items:center}
+.top nav a:hover,.top nav a.on{color:var(--ink);background:var(--panel)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px);display:grid;grid-template-columns:270px minmax(0,1fr);gap:56px}
+aside{position:sticky;top:84px;align-self:start;padding:36px 0}
+.photo{width:148px;height:148px;border-radius:50%;border:1px solid var(--line);object-fit:cover;object-position:50% 30%;display:block;background:var(--panel)}
+.photo-note{font-size:13px;color:var(--mute);margin:8px 0 0}
+aside h1{font-size:30px;margin:20px 0 6px}
+.role{color:var(--mute);margin:0 0 18px;font-size:15.5px}
+.links{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.links li{border-bottom:1px solid var(--line)}
+.links a,.links span{display:flex;gap:10px;align-items:center;padding:11px 2px;min-height:44px;font-size:15.5px;text-decoration:none}
+.links a{color:var(--ink)}.links a:hover{color:var(--x)}
+.links svg{width:18px;height:18px;flex:none;color:var(--mute)}
+main{padding:36px 0 40px}
+section{padding:34px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+.lead{font-size:19px;line-height:1.55;max-width:62ch}
+.banner{margin:0 0 30px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(14px,2.5vw,26px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:26px;align-items:center}
+.banner svg{width:100%;height:auto;display:block;max-height:420px}
+.legend{list-style:none;margin:0 0 12px;padding:0;font-size:15px}
+.legend li{display:flex;gap:10px;align-items:center;padding:5px 0}
+.sw{width:18px;height:18px;border-radius:4px;flex:none}
+.cap{font-size:14.5px;color:var(--mute);margin:0}
+.pulse{animation:p 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes p{50%{transform:scale(1.25);opacity:.75}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none}html{scroll-behavior:auto}}
+.status{display:inline-block;font-size:14px;font-weight:500;padding:4px 10px;border-radius:999px;background:var(--xf);color:var(--x);margin-bottom:14px}
+.qs{margin:0 0 14px;padding-left:20px;max-width:68ch}.qs li{margin-bottom:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{border:1px solid var(--line);border-radius:12px;padding:20px 22px;background:var(--bg)}
+.card h3{margin-top:0}
+.card p{font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;list-style:none}
+.tags li{font-size:13px;padding:3px 9px;border-radius:6px;background:var(--panel);color:var(--mute)}
+.tl{list-style:none;margin:0;padding:0}
+.tl>li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:16px 0;border-top:1px solid var(--line)}
+.tl>li:first-child{border-top:0}
+.when{color:var(--mute);font-size:15px;white-space:nowrap;padding-top:2px}
+.tl h3{margin:0 0 4px;font-size:19px}
+.where{color:var(--mute);margin:0 0 8px;font-size:15.5px}
+.tl ul{margin:0;padding-left:18px;max-width:68ch}.tl ul li{margin-bottom:5px;font-size:15.5px}
+footer{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:860px){
+ .wrap{grid-template-columns:minmax(0,1fr);gap:0}
+ aside{position:static;padding:28px 0 4px;display:grid;grid-template-columns:110px minmax(0,1fr);gap:0 20px;align-items:center}
+ .photo{width:110px;height:110px}
+ .photo-note{display:none}
+ aside h1{margin-top:0;font-size:27px}
+ .links{grid-column:1/-1;margin-top:18px}
+ .banner{grid-template-columns:minmax(0,1fr)}
+ .brand{display:none}.top nav{margin-left:0}
+}
+@media(max-width:600px){
+ .tl>li{grid-template-columns:minmax(0,1fr);gap:2px}
+ aside{grid-template-columns:84px minmax(0,1fr);gap:0 14px}
+ .photo{width:84px;height:84px}
+ aside h1{font-size:24px}
+ .lead{font-size:17.5px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+ <a class="brand" href="#welcome">Damanpreet Singh</a>
+ <nav aria-label="Sections">
+  <a href="#welcome">Welcome</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#about">About Me</a>
+ </nav>
+</div></header>
+
+<div class="wrap">
+<aside>
+ <div>
+  <img class="photo" src="profile.jpg" alt="Damanpreet Singh" width="148" height="148">
+ </div>
+ <div>
+  <h1>Damanpreet Singh</h1>
+  <p class="role">M.S. Quantum Technology<br>San José State University</p>
+ </div>
+ <ul class="links">
+  <li><a href="https://www.linkedin.com/in/daman-singh-63414728a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a></li>
+  <li><a href="https://github.com/d51ngh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4 1.2-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.8-2.3c2.7-.3 5.6-1.3 5.6-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.6 2.5 5.6 2.8 5.6 2.8a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.2c0 4.6 2.9 5.7 5.6 6a3 3 0 0 0-.8 2.3V21"/></svg>GitHub</a></li>
+  <li><a href="https://d51ngh.github.io/Simulation-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h8M6 8v8M18 8v8M8 18h8"/></svg>Interactive simulations</a></li>
+  <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>San José, California</span></li>
+ </ul>
+</aside>
+
+<main>
+<section id="welcome" style="padding-top:0">
+ <figure class="banner" aria-label="Surface code figure">
+  <svg id="lattice" viewBox="-70 -70 540 540" role="img" aria-label="A distance-5 surface code lattice with one phase-flip error and the two checks it triggers"></svg>
+  <figcaption>
+   <ul class="legend">
+    <li><span class="sw" style="background:var(--xf);border:2px solid var(--x)"></span>X-type checks (catch phase flips)</li>
+    <li><span class="sw" style="background:var(--zf);border:2px solid var(--z)"></span>Z-type checks (catch bit flips)</li>
+    <li><span class="sw" style="background:var(--z);border-radius:50%"></span>Lit checks after one phase-flip error</li>
+   </ul>
+   <p class="cap">A distance-5 surface code. One phase flip on a data qubit lights up the two X-type checks beside it. The decoder pairs them (dashed line) to find the error. My thesis asks what happens when these errors are correlated in time.</p>
+  </figcaption>
+ </figure>
+ <h2>Welcome</h2>
+ <p class="lead">I'm Damanpreet Singh, an M.S. student in Quantum Technology at San José State University. I study quantum error correction: how real hardware noise affects surface-code decoding, and how to build decoders that adapt to it.</p>
+ <p>My thesis is advised by Prof. Hilary Hurst (Physics &amp; Astronomy) and Prof. Robert Morelos-Zaragoza (Electrical Engineering). I'm applying to PhD programs in quantum error correction and fault-tolerant quantum computing for Fall 2027, and I'm especially interested in work that connects decoding to superconducting-qubit hardware.</p>
+</section>
+
+<section id="research">
+ <h2>Research</h2>
+ <span class="status">M.S. thesis · in progress</span>
+ <h3 style="margin-top:4px">Surface-code decoding under temporally correlated noise</h3>
+ <p>Most decoder studies assume errors are independent from one round of syndrome measurement to the next. Real superconducting qubits drift: the noise they see has memory. I model that memory and ask how a decoder should account for it.</p>
+ <ul class="qs">
+  <li><strong>Noise model.</strong> Transmon-inspired, time-dependent noise is modeled as an Ornstein–Uhlenbeck process with a tunable correlation time τ<sub>c</sub>. The average physical error rate is held fixed, so the comparison with independent (IID) noise is controlled.</li>
+  <li><strong>Simulation.</strong> A reproducible Python pipeline (Stim, PyMatching, NumPy, SciPy) runs distance-3, 5 and 7 surface codes over repeated syndrome-extraction rounds with minimum-weight perfect matching decoding.</li>
+  <li><strong>Question.</strong> Does matching the decoder's syndrome-memory window T to the noise correlation time τ<sub>c</sub> reduce logical error rates? What does that cost in detection latency and decoding time?</li>
+ </ul>
+ <h3>Interests</h3>
+ <p>Quantum error correction and fault-tolerant architectures · surface-code decoding under correlated noise · superconducting-qubit noise modeling · real-time, hardware-aware decoders · machine learning for decoding</p>
+</section>
+
+<section id="projects">
+ <h2>Projects &amp; Software</h2>
+ <div class="cards">
+  <article class="card">
+   <h3>Interactive QEC simulations</h3>
+   <ul class="tags"><li>JavaScript</li><li>Visualization</li></ul>
+   <p>Browser simulations showing how phase noise on a transmon qubit becomes detectable through weight-4 stabilizer measurements, and how CNOT scheduling affects detection latency.</p>
+   <a href="https://d51ngh.github.io/Simulation-1">Open the simulations →</a>
+  </article>
+  <article class="card">
+   <h3>Correlated-noise decoding pipeline</h3>
+   <ul class="tags"><li>Python</li><li>Stim</li><li>PyMatching</li></ul>
+   <p>Thesis simulation framework: Ornstein–Uhlenbeck noise injection, multi-round surface-code circuits at d = 3, 5, 7, MWPM decoding and logical error-rate analysis against an IID baseline.</p>
+   <a href="#research">Read about the research →</a>
+  </article>
+ </div>
+</section>
+
+<section id="experience">
+ <h2>Experience &amp; Service</h2>
+ <ol class="tl">
+  <li><span class="when">Present</span><div>
+   <h3>Graduate Researcher, M.S. Thesis</h3>
+   <p class="where">San José State University · advisors H. Hurst and R. Morelos-Zaragoza</p>
+   <ul><li>Surface-code decoding under temporally correlated noise (see Research).</li></ul></div></li>
+  <li><span class="when">2026 – present</span><div>
+   <h3>Vice President, Society of Quantum Engineers</h3>
+   <p class="where">San José State University</p>
+   <ul><li>Organize quantum computing projects, hackathons, workshops, competitions and guest-speaker events with industry researchers.</li>
+   <li>Coordinate student-led projects and educational sessions connecting quantum concepts to real-world technologies.</li></ul></div></li>
+  <li><span class="when">2023 – 2025</span><div>
+   <h3>Business Analyst</h3>
+   <p class="where">Insight Global</p>
+   <ul><li>Applied automation and AI tools to streamline reporting, data analysis and documentation workflows.</li>
+   <li>Translated business needs into technical requirements, with a focus on automating manual processes.</li>
+   <li>Explained complex technical problems clearly to engineering and non-technical teams.</li></ul></div></li>
+ </ol>
+</section>
+
+<section id="education">
+ <h2>Education</h2>
+ <ol class="tl">
+  <li><span class="when">2027 (expected)</span><div>
+   <h3>M.S., Quantum Technology</h3>
+   <p class="where">San José State University · GPA 3.83 / 4.00</p>
+   <ul><li>Joint program of Physics &amp; Astronomy and Electrical Engineering.</li>
+   <li>Coursework: quantum programming, quantum information, quantum many-body physics, semiconductor devices, electro-optics, cryogenic nanoelectronics, CMOS/ASIC design.</li></ul></div></li>
+  <li><span class="when">Earlier</span><div>
+   <h3>B.S., Computer Science and Economics</h3>
+   <p class="where">Santa Clara University</p>
+   <ul><li>Emphases in Cybersecurity (CS) and Data Analytics (Economics).</li></ul></div></li>
+ </ol>
+</section>
+
+<section id="about">
+ <h2>About Me</h2>
+ <p>I came to quantum computing from computer science and economics. After my B.S. at Santa Clara University, I spent two years as a business analyst, where I used automation and AI tools to take repetitive work off people's plates and learned to explain technical problems to people who don't live in them.</p>
+ <p>That pull toward systems that work reliably brought me to the M.S. in Quantum Technology at SJSU, the first degree of its kind in California. Quantum error correction is where I found my fit: it sits right where physics, information theory and engineering meet. Outside research, I help run the Society of Quantum Engineers, bringing students together with people building quantum technology in Silicon Valley.</p>
+</section>
+</main>
+</div>
+<footer>© 2026 Damanpreet Singh · Last updated November 2026</footer>
+
+<script>
+{
+var s=document.getElementById('lattice'),N=5,G=100,h='';
+var typ=function(r,c){return (r+c)%2===0?'x':'z'};
+var lit={'1,1':1,'2,2':1};
+for(var r=0;r<N-1;r++)for(var c=0;c<N-1;c++){var t=typ(r,c),on=lit[r+','+c];
+ h+='<rect x="'+c*G+'" y="'+r*G+'" width="'+G+'" height="'+G+'" fill="'+(on?'var(--z)':'var(--'+t+'f)')+'" fill-opacity="'+(on?0.22:1)+'" stroke="var(--'+t+')" stroke-width="2.5"/>';}
+var arc=function(x1,y1,x2,y2,t){return '<path d="M'+x1+' '+y1+' A50 50 0 0 0 '+x2+' '+y2+' Z" fill="var(--'+t+'f)" stroke="var(--'+t+')" stroke-width="2.5"/>'};
+[1,3].forEach(function(c){h+=arc((c+1)*G,0,c*G,0,'x')});
+[0,2].forEach(function(c){h+=arc(c*G,4*G,(c+1)*G,4*G,'x')});
+[0,2].forEach(function(r){h+=arc(0,r*G,0,(r+1)*G,'z')});
+[1,3].forEach(function(r){h+=arc(4*G,(r+1)*G,4*G,r*G,'z')});
+h+='<line x1="150" y1="150" x2="250" y2="250" stroke="var(--ink)" stroke-width="3" stroke-dasharray="8 7"/>';
+for(var r=0;r<N;r++)for(var c=0;c<N;c++){var e=r===2&&c===2;
+ h+='<circle cx="'+c*G+'" cy="'+r*G+'" r="'+(e?15:11)+'" fill="'+(e?'var(--bg)':'var(--q)')+'" stroke="var(--q)" stroke-width="'+(e?4:0)+'"/>';}
+h+='<text x="200" y="207" text-anchor="middle" font-family="Source Serif 4,serif" font-weight="700" font-size="20" fill="var(--ink)">Z</text>';
+h+='<circle class="pulse" cx="150" cy="150" r="13" fill="var(--z)"/><circle class="pulse" cx="250" cy="250" r="13" fill="var(--z)"/>';
+s.innerHTML=h;
+var links=[].slice.call(document.querySelectorAll('.top nav a'));
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-40% 0px -55% 0px'});
+links.forEach(function(a){var x=document.querySelector(a.getAttribute('href'));if(x)io.observe(x)});
+}
+</script>
+</body>
+</html>
