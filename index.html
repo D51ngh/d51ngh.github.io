@@ -107,7 +107,7 @@ footer{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 40px;color:var(
  <ul class="links">
   <li><a href="https://www.linkedin.com/in/daman-singh-63414728a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a></li>
   <li><a href="https://github.com/d51ngh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4 1.2-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.8-2.3c2.7-.3 5.6-1.3 5.6-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.6 2.5 5.6 2.8 5.6 2.8a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.2c0 4.6 2.9 5.7 5.6 6a3 3 0 0 0-.8 2.3V21"/></svg>GitHub</a></li>
-  <li><a href="https://d51ngh.github.io/Simulation-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h8M6 8v8M18 8v8M8 18h8"/></svg>Interactive simulations</a></li>
+  <li><a href="https://d51ngh.github.io/Simulation-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h8M6 8v8M18 8v8M8 18h8"/></svg>Research &amp; simulations</a></li>
   <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>San José, California</span></li>
  </ul>
 </aside>
@@ -148,28 +148,22 @@ footer{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 40px;color:var(
  <h2>Projects &amp; Software</h2>
  <div class="cards">
   <article class="card">
+   <h3>Surface Code Lab</h3>
+   <ul class="tags"><li>Thesis</li><li>JavaScript</li><li>QuTiP</li></ul>
+   <p>My main research tool. Add drifting phase noise to the data qubits of a distance-3 or 5 surface code, watch the stabilizers respond round by round, and see how the decoder reads the syndrome history.</p>
+   <a href="https://d51ngh.github.io/Simulation-1/surface-lab.html">Open the lab →</a>
+  </article>
+  <article class="card">
    <h3>Surface-code decoders, animated</h3>
    <ul class="tags"><li>JavaScript</li><li>Stim</li><li>sinter</li></ul>
-   <p>Step-by-step animations of every major decoder (MWPM, Union-Find, BP+OSD, Relay-BP, Tesseract, sliding window) on the 3D space-time syndrome, an interactive lab where you place errors yourself, and a benchmark of the real libraries on circuit-level noise.</p>
-   <a href="https://d51ngh.github.io/Decoders/">Open the decoders lab →</a> · <a href="https://github.com/D51ngh/Decoders">Code</a>
+   <p>Step-by-step animations of every major decoder (MWPM, Union-Find, BP+OSD, Tesseract and more) on the 3D space-time syndrome, plus a benchmark of the real libraries.</p>
+   <a href="https://d51ngh.github.io/Decoders/">Open the decoders →</a>
   </article>
   <article class="card">
    <h3>Noise Generation</h3>
    <ul class="tags"><li>JavaScript</li><li>Noise modeling</li></ul>
-   <p>A dashboard for designing structured noise on the surface code (gradients, hot spots, drift, bursts) and comparing decoders that know the noise with decoders that assume it is uniform. Exports Stim detector error models.</p>
-   <a href="https://d51ngh.github.io/noise-generation/">Open the dashboard →</a> · <a href="https://github.com/D51ngh/noise-generation">Code</a>
-  </article>
-  <article class="card">
-   <h3>Simulation Lab: drifting noise on a stabilizer</h3>
-   <ul class="tags"><li>JavaScript</li><li>Visualization</li></ul>
-   <p>Set the noise and gate timing on one weight-4 X stabilizer, then run single shots or collect statistics to see when phase drift on a transmon becomes detectable, and how CNOT scheduling affects detection latency.</p>
-   <a href="https://d51ngh.github.io/Simulation-1/lab.html">Open the lab →</a> · <a href="https://d51ngh.github.io/Simulation-1/report.html">Mini report</a> · <a href="https://github.com/D51ngh/Simulation-1">Code</a>
-  </article>
-  <article class="card">
-   <h3>Correlated-noise decoding pipeline</h3>
-   <ul class="tags"><li>Python</li><li>Stim</li><li>PyMatching</li></ul>
-   <p>Thesis simulation framework: Ornstein–Uhlenbeck noise injection, multi-round surface-code circuits at d = 3, 5, 7, MWPM decoding and logical error-rate analysis against an IID baseline.</p>
-   <a href="#research">Read about the research →</a>
+   <p>Design structured noise (hot spots, gradients, drift, bursts) and compare decoders that know the noise with decoders that assume it is uniform.</p>
+   <a href="https://d51ngh.github.io/noise-generation/">Open the dashboard →</a>
   </article>
  </div>
 </section>
