@@ -85,13 +85,16 @@ footer{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 40px;color:var(
  aside h1{font-size:24px}
  .lead{font-size:17.5px}
 }
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}
+.btns a{display:inline-block;padding:11px 16px;border-radius:9px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--x);color:var(--x)}
+.btns a.primary{background:var(--x);color:var(--bg)}
 </style>
 </head>
 <body>
 <header class="top"><div class="in">
  <a class="brand" href="#welcome">Daman Singh</a>
  <nav aria-label="Sections">
-  <a href="#welcome">Welcome</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#about">About Me</a>
+  <a href="#welcome">Welcome</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#about">About Me</a>
  </nav>
 </div></header>
 
@@ -114,6 +117,13 @@ footer{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 40px;color:var(
 
 <main>
 <section id="welcome" style="padding-top:0">
+ <h2>Welcome</h2>
+ <p class="lead">I study how time-correlated noise in superconducting qubits affects surface-code decoding, and how decoders can use that temporal structure.</p>
+ <p>I'm an M.S. student in Quantum Technology at San José State University, advised by Prof. Hilary Hurst (Physics &amp; Astronomy) and Prof. Robert Morelos-Zaragoza (Electrical Engineering). I'm applying to PhD programs in quantum error correction and fault-tolerant quantum computing for Fall 2027.</p>
+ <div class="btns">
+  <a class="primary" href="https://d51ngh.github.io/MS-thesis/report.html">Read my research summary →</a>
+  <a href="https://d51ngh.github.io/MS-thesis/surface-lab.html">Explore the Surface Code Lab</a>
+ </div>
  <figure class="banner" aria-label="Surface code figure">
    <a href="https://d51ngh.github.io/MS-thesis/surface-lab.html"><img src="surface-lab.webp" width="560" height="542" style="width:100%;height:auto;display:block;border-radius:12px" alt="A distance-3 surface code from my Surface Code Lab: nine data qubits drawn as Bloch spheres, with X and Z stabilizer checks between them"></a>
    <div style="display:none" aria-hidden="true"><svg id="lattice"></svg></div>
@@ -121,44 +131,18 @@ footer{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 40px;color:var(
     <p class="cap">A distance-3 surface code from my Surface Code Lab. Each data qubit (D1–D9) is drawn as a Bloch sphere showing its phase, and the X and Z checks between them catch phase and bit flips. My thesis asks what happens when that phase drifts over time. <a href="https://d51ngh.github.io/MS-thesis/surface-lab.html">Try the lab →</a></p>
    </figcaption>
  </figure>
- <h2>Welcome</h2>
- <p class="lead">I'm Daman Singh, an M.S. student in Quantum Technology at San José State University. I study quantum error correction: how real hardware noise affects surface-code decoding, and how to build decoders that adapt to it.</p>
- <p>My thesis is advised by Prof. Hilary Hurst (Physics &amp; Astronomy) and Prof. Robert Morelos-Zaragoza (Electrical Engineering). I'm applying to PhD programs in quantum error correction and fault-tolerant quantum computing for Fall 2027, and I'm especially interested in work that connects decoding to superconducting-qubit hardware.</p>
 </section>
 
 <section id="research">
  <h2>Research</h2>
  <span class="status">M.S. thesis · in progress</span>
  <h3 style="margin-top:4px">Surface-code decoding under temporally correlated noise</h3>
- <p>Most decoder studies assume errors are independent from one round of syndrome measurement to the next. Real superconducting qubits drift: the noise they see has memory. I model that memory and ask how a decoder should account for it.</p>
- <ul class="qs">
-  <li><strong>Noise model.</strong> Transmon-inspired, time-dependent noise is modeled as an Ornstein–Uhlenbeck process with a tunable correlation time τ<sub>c</sub>. The average physical error rate is held fixed, so the comparison with independent (IID) noise is controlled.</li>
-  <li><strong>Simulation.</strong> A reproducible Python pipeline (Stim, PyMatching, NumPy, SciPy) runs distance-3, 5 and 7 surface codes over repeated syndrome-extraction rounds with minimum-weight perfect matching decoding.</li>
-  <li><strong>Question.</strong> Does matching the decoder's syndrome-memory window T to the noise correlation time τ<sub>c</sub> reduce logical error rates? What does that cost in detection latency and decoding time?</li>
- </ul>
- <p class="cta"><a href="https://d51ngh.github.io/MS-thesis/report.html"><strong>Read the 5-minute research summary →</strong></a><br>The question, the noise model, a worked example, current status and next steps.</p>
+ <p>Most decoder studies assume errors are independent from one round of checks to the next. Real superconducting qubits drift, so their noise has memory. I model that drift as an Ornstein–Uhlenbeck process and follow it through the qubit's phase, the stabilizer checks and the decoder.</p>
+ <p><b>Done so far:</b> the noise-to-syndrome model, timing and syndrome-statistics experiments in an interactive Surface Code Lab, and a QuTiP check of the phase model. <b>Next:</b> multi-round distance-3, 5 and 7 circuits in Stim with PyMatching, then a decoder that uses the noise correlation time.</p>
+ <p class="cta"><a href="https://d51ngh.github.io/MS-thesis/"><strong>Research home →</strong></a> the summary, the lab, a step-by-step walkthrough and a PDF.</p>
  <h3>Interests</h3>
- <p>Quantum error correction and fault-tolerant architectures · surface-code decoding under correlated noise · superconducting-qubit noise modeling · real-time, hardware-aware decoders · machine learning for decoding</p>
+ <p>Quantum error correction and fault-tolerant architectures · decoding under correlated noise · superconducting-qubit noise modeling · real-time, hardware-aware decoders</p>
 </section>
-
-<section id="projects">
- <h2>Projects &amp; Software</h2>
- <div class="cards">
-  <article class="card">
-   <h3>Surface Code Lab</h3>
-   <ul class="tags"><li>Thesis</li><li>JavaScript</li><li>Visualization</li></ul>
-   <p>My main research tool. Add drifting phase noise to the data qubits of a distance-3 or 5 surface code, watch the stabilizers respond round by round, and see how the decoder reads the syndrome history.</p>
-   <a href="https://d51ngh.github.io/MS-thesis/surface-lab.html">Open the lab →</a>
-  </article>
-  <article class="card">
-   <h3>Step-by-step walkthrough</h3>
-   <ul class="tags"><li>Tutorial</li><li>JavaScript</li></ul>
-   <p>Seven short steps, each with a live simulation: from a single qubit's phase error, to one stabilizer round, gate timing and detection latency, to decoding a distance-3 surface code with minimum-weight perfect matching.</p>
-   <a href="https://d51ngh.github.io/MS-thesis/walkthrough.html">Start the walkthrough →</a>
-  </article>
- </div>
-</section>
-
 <section id="experience">
  <h2>Experience &amp; Service</h2>
  <ol class="tl">
@@ -197,8 +181,7 @@ footer{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 40px;color:var(
 
 <section id="about">
  <h2>About Me</h2>
- <p>I've always wanted to know how things work underneath. I started in computer science and economics at Santa Clara University, then spent two years as a business analyst, using automation and AI tools to make everyday work simpler.</p>
- <p>Quantum computing pulled me in with a question I still can't stop thinking about: how do you keep information safe on hardware that is constantly being nudged by its environment? That question led me to SJSU's M.S. in Quantum Technology and to quantum error correction, where physics, information theory and engineering meet. Outside research, I help run the Society of Quantum Engineers, bringing students together with people building quantum technology in Silicon Valley.</p>
+ <p>I started in computer science and economics at Santa Clara University, then spent two years as a business analyst building automation tools. Quantum computing pulled me in with one question: how do you keep information safe on hardware that is constantly nudged by its environment? That question led me to SJSU and to quantum error correction. Outside research, I help run the Society of Quantum Engineers.</p>
 </section>
 </main>
 </div>
