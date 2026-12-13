@@ -118,7 +118,7 @@ footer{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 40px;color:var(
 <main>
 <section id="welcome" style="padding-top:0">
  <h2>Welcome</h2>
- <p class="lead">I study how time-correlated noise in superconducting qubits affects surface-code decoding, and how decoders can use that temporal structure.</p>
+ <p class="lead">I study how to fix errors in quantum computers when the noise behind them drifts slowly over time.</p>
  <p>I'm an M.S. student in Quantum Technology at San José State University, advised by Prof. Hilary Hurst (Physics &amp; Astronomy) and Prof. Robert Morelos-Zaragoza (Electrical Engineering). I'm applying to PhD programs in quantum error correction and fault-tolerant quantum computing for Fall 2027.</p>
  <div class="btns">
   <a class="primary" href="https://d51ngh.github.io/MS-thesis/report.html">Read my research summary →</a>
@@ -136,10 +136,12 @@ footer{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 40px;color:var(
 <section id="research">
  <h2>Research</h2>
  <span class="status">M.S. thesis · in progress</span>
- <h3 style="margin-top:4px">Surface-code decoding under temporally correlated noise</h3>
- <p>Most decoder studies assume errors are independent from one round of checks to the next. Real superconducting qubits drift, so their noise has memory. I model that drift as an Ornstein–Uhlenbeck process and follow it through the qubit's phase, the stabilizer checks and the decoder.</p>
- <p><b>Main result so far:</b> the drift can be measured from the syndrome record alone, with no separate calibration. In simulation with Willow-level hardware errors and 100,000 shots, my estimator recovers the drift's correlation time within 10% and its amplitude within 2 kHz for correlation times of 2 µs and up. It reported no false memory in 30 runs without drift memory, and noise rebuilt from the estimates reproduces 91 to 98% of the original detection events.</p>
- <p><b>Built along the way:</b> the noise-to-syndrome model, an interactive Surface Code Lab with space-time matching, a QuTiP check of the phase model, and a Stim + PyMatching pipeline for multi-round distance-3, 5 and 7 surface codes. <b>Next:</b> a decoder that uses the estimated drift parameters, and tests with drift shared by neighboring qubits.</p>
+ <h3 style="margin-top:4px">Error correction when qubit noise has memory</h3>
+ <p>Quantum computers make small errors all the time, so they keep running quick checks to catch them. A program called a <b>decoder</b> reads those check results and works out what went wrong so it can be fixed.</p>
+ <p>Most decoders assume every error is a one-off, unrelated to the ones before it. Real qubits don't work like that. Their settings drift slowly, a bit like a radio going out of tune, so a qubit that just made an error is more likely to make another one soon. In other words, the noise has <b>memory</b>.</p>
+ <p><b>My main result:</b> that memory can be measured using only the check results the computer already records. No extra calibration experiments are needed. In simulations with error rates taken from Google's Willow chip, my method estimates how long the drift lasts to within 10%. It never reported memory that wasn't there in 30 test runs, and noise rebuilt from its estimates reproduces 91 to 98% of the original check results.</p>
+ <p><b>Why it matters:</b> a decoder that knows how the noise behaves can make better guesses about what went wrong. My next step is to build a decoder that uses these estimates.</p>
+ <p style="font-size:15px;color:var(--mute)">Tools: Stim and PyMatching (distance-3, 5 and 7 surface codes), QuTiP, and an interactive <a href="https://d51ngh.github.io/MS-thesis/surface-lab.html">Surface Code Lab</a> I built.</p>
  <p class="cta"><a href="https://d51ngh.github.io/MS-thesis/"><strong>Research home →</strong></a> the summary, the lab and a step-by-step walkthrough.</p>
  <h3>Interests</h3>
  <p>Quantum error correction and fault-tolerant architectures · decoding under correlated noise · superconducting-qubit noise modeling · real-time, hardware-aware decoders</p>
