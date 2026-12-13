@@ -138,7 +138,8 @@ footer{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 40px;color:var(
  <span class="status">M.S. thesis · in progress</span>
  <h3 style="margin-top:4px">Surface-code decoding under temporally correlated noise</h3>
  <p>Most decoder studies assume errors are independent from one round of checks to the next. Real superconducting qubits drift, so their noise has memory. I model that drift as an Ornstein–Uhlenbeck process and follow it through the qubit's phase, the stabilizer checks and the decoder.</p>
- <p><b>Done so far:</b> the noise-to-syndrome model, timing and syndrome-statistics experiments in an interactive Surface Code Lab, a QuTiP check of the phase model, and a Stim + PyMatching pipeline for multi-round distance-3, 5 and 7 surface codes with an independent-noise baseline. <b>Next:</b> adding the drifting noise to that pipeline, then a decoder that uses the noise correlation time.</p>
+ <p><b>Main result so far:</b> the drift can be measured from the syndrome record alone, with no separate calibration. In simulation with Willow-level hardware errors and 100,000 shots, my estimator recovers the drift's correlation time within 10% and its amplitude within 2 kHz for correlation times of 2 µs and up. It reported no false memory in 30 runs without drift memory, and noise rebuilt from the estimates reproduces 91 to 98% of the original detection events.</p>
+ <p><b>Built along the way:</b> the noise-to-syndrome model, an interactive Surface Code Lab with space-time matching, a QuTiP check of the phase model, and a Stim + PyMatching pipeline for multi-round distance-3, 5 and 7 surface codes. <b>Next:</b> a decoder that uses the estimated drift parameters, and tests with drift shared by neighboring qubits.</p>
  <p class="cta"><a href="https://d51ngh.github.io/MS-thesis/"><strong>Research home →</strong></a> the summary, the lab and a step-by-step walkthrough.</p>
  <h3>Interests</h3>
  <p>Quantum error correction and fault-tolerant architectures · decoding under correlated noise · superconducting-qubit noise modeling · real-time, hardware-aware decoders</p>
@@ -185,7 +186,7 @@ footer{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 40px;color:var(
 </section>
 </main>
 </div>
-<footer>© 2026 Daman Singh · Last updated November 2026</footer>
+<footer>© 2026 Daman Singh · Last updated December 2026</footer>
 
 <script>
 {
